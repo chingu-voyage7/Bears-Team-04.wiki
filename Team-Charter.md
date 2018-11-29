@@ -15,3 +15,10 @@ Above everything else, each of us will take this to heart going forward:
 - Provide all feedback in a constructive manner, and receive it gracefully.
 - Embrace mistakes as part of the process. You will make them.
 - **Be willing to help and ask for help. Take pride in sharing knowledge**.
+
+## **Roles/Responsibilities**
+Since we're all working towards fullstack proficiency, instead of having rigid roles, we will have preferential roles based on our objective and/or to balance work between different fronts.
+In addition, since styling and design seems to be our weak point overall, we will try to collaborate when it comes to it.
+@jidemobell, @lunogen will prioritize backend tasks.
+@peoray, raphaelAdile will prioritize frontend tasks.
+@lunogen will also act as PM for the cohort.
